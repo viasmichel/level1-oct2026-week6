@@ -3,15 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 26 — incomplete starter</title>
+  <!--Fictional Activity-->
+  <title>Wildlife Explorers Club</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header><h1>Day 26 — TODO: your own title</h1></header>
+  <header><h1>Welcome to the Wildlife Explorers</h1></header>
   <main>
-    <p>Incomplete starter. Follow this folder's README and complete its test record.</p>
-    <!-- TODO: build the required semantic content and accessible controls/results. -->
+    <p>Join our fictional adventure and discover the amazing Wildlife
+      of West Africa. Choose a nickname to begin your exploration.
+    </p>
+    <!--Semantics-->
+    <form id="nicknameForm">
+   
+      <label for="nicknameInput">
+    Please Enter your nickname before joining the adventure:
+    </label>
+
+    <input
+    type="text"
+    id="nicknameInput"
+    name="nickname"
+    placeholder="SafariStar"
+    >
+  <button type="submit">Join the Adventure</button></form>
+  <p id="feedback" role="status">
+    Your welcome message will appear here.
+  </p>
   </main>
   <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
 </body>

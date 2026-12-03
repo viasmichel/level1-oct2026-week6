@@ -21,10 +21,27 @@ From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Fictional activity and own element IDs: TODO
-- Why read the current `.value` inside the handler? TODO
-- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: TODO
-- One issue/repair/retest, or honest no-issue finding: TODO
+- Fictional activity and own element IDs:
+
+Fictional activity= Wildlife Explorers Club.
+
+The goal is to invite visitors to explore the wildlife of West Africa
+
+- Why read the current `.value` inside the handler?
+
+Because I want JavaScript to get the nickname entered by tj visitor at the time they submit the form as the program a;ways uses the last infomation probided
+
+- Trace using your own names: `submit → preventDefault → trim → decision → textContent`:
+
+When a visitor submit form, JavaScript detect it and even.preventDefault() prevents the browser from refreshing the page. nicknameInput.value.trim() reads the nickname and remove extra spaces. And if...else statrement checks if visitor entered a nickname. If the field is empty a message ask the visitor to enter a nickname. Otherwise the program uses feedback.textContent to display a personalized welcome message
+
+- One issue/repair/retest, or honest no-issue finding:
+
+
+
+I encountered 2 problemes and corrected them. Fistr I accidentally assigned the same ID to the form and the imput field in the index.html. I corrected by giving the form the ID nicknameForm and keeping nicknameInput for the text field.
+
+Second, my greeting displayed ${nickname} instead of the actual name. I discovered and used single quotation marks instead of backticks. I corrected it, saved the file and refereshed the page and when I entered SafariStar it worked. These corrections helped me bettre inderstand how HTML element IDs connect to JavaScript
 
 ## Ready for review
 
