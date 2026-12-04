@@ -21,18 +21,18 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your starting three titles: TODO
-- Observed starting `.length` and index `0` value: TODO
-- Fourth title added with `.push()` and observed new length: TODO
-- Explain how an array string becomes a DOM list item: TODO
-- Explain why the clear operation is before the loop: TODO
-- Repeat-render observation and any issue/repair: TODO
+- Your starting three titles: Explore the Rainforest; Discover the Wildlife; and Visit Bamboo Forest
+- Observed starting `.length` and index `0` value: Starting array length was 3. When I accessed activities[0], JavaScript returned "Explore the Rainforest" which is the first title in the array.
+- Fourth title added with `.push()` and observed new length: After adding the fourth title with .push() the lengh increases form 3 to 4
+- Explain how an array string becomes a DOM list item:  The renderTitles(items) function uses a for.... of loop to go through each titles. Then JavaScript created a new list element  using document.createElement("li") and placed the title inside the element using .textContent and added it to the HTML list using .append().
+- Explain why the clear operation is before the loop: To prevent duplicates
+- Repeat-render observation and any issue/repair: I used  renderTitles(activities) twice in the same array.The page continue to display 4 activities instead of 8. Thi confirmed that the function works. No probleme encountered
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
+- [X] Required behavior works in this day's own page.
+- [X] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [X] These explanations match your own element/function names and data.
 - [ ] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
