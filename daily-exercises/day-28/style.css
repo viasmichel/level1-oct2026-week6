@@ -1,3 +1,92 @@
 /* Day 28 TODO: add readable spacing, wrapping, and responsive layout. */
 /* TODO: give keyboard focus a clearly visible style. */
 /* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+
+/*Applying consistent sizing to all elements*/
+*{
+    box-sizing: border-box;
+}
+
+/*General page styling*/
+body {
+font-family: Arial, sans-serif;
+line-height: 1.6;
+margin: 0;
+padding: 20px;
+background-color: #f0f4f0;
+color: #263626;
+
+}
+
+/*Page heading*/
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+h1{
+    color: #28613b;
+}
+
+/*Main content area*/
+main {
+    max-width: 650px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/*Activity List*/
+ul {
+    padding-left: 25px;
+}
+
+li {
+margin-bottom: 16px;
+overflow: anywhere;
+}
+
+h3 {
+    color: #23613b;
+    margin-bottom: 4px;
+}
+
+li p {
+    margin: 2px 0;
+}
+
+/*Activity count*/
+#activityCount {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #28613b;
+}
+
+/*Visible keyboard focus*/
+a:focus-visible{
+    outline: 3px solid #e09b26;
+    outline-offset: 4px;
+}
+
+/*Footer*/
+footer {
+    text-align: center;
+    margin-top: 25px;
+}
+
+/*Mobile layout*/
+@media (max-width: 600px) {
+    body{
+        padding: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
