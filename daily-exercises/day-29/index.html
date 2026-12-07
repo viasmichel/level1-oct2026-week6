@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Activity Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><h1>West African Nature Activities</h1>
+  </header>
+  <main>
+    <p>Discover nature, wildlife, and biodiversity
+      through our activities
+    </p>
+    <!-- Search form -->
+     <form id="searchForm">
+
+      <label for="searchInput">
+        Search activities by title:
+      </label>
+
+      <input
+      type="text"
+      id="searchInput"
+      name="search"
+      placeholder="Enter an activity title"
+      >
+
+      <button type="submit">Search</button>
+
+     </form>
+
+     <!--Activity search results-->
+     <h2>Available Activities</h2>
+     
+     <ul id="activityList">
+     </ul>
+
+     <!--Search result status-->
+     <p id="activityCount" role="status" aria-live="polite">
+      Activities will appear here
+     </p>
+  
+    </main>
+  <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
+</body>
+</html>

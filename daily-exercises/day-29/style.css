@@ -1,0 +1,134 @@
+/* Day 29 TODO: add readable spacing, wrapping, and responsive layout. */
+/* TODO: give keyboard focus a clearly visible style. */
+/* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+
+
+/*Apply consistent sizing to all elements*/
+*{
+    box-sizing: border-box;
+}
+
+/*General page styling*/
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f4f0;
+    color: #263626;
+}
+
+/*Page header*/
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #28613b;
+}
+
+/*Main content container*/
+
+main {
+    max-width: 650px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/*Search form*/
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aab8aa;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/*Search button*/
+
+button {
+    padding: 12px;
+    background-color: #28613b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+background-color: #194629;
+}
+
+/*Activity list*/
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+    }
+
+    h3 {
+        color: #28613b;
+        margin-bottom: 4px;
+    }
+
+    li p {
+        margin: 2px 0;
+    }
+
+    /*Search result*/
+    #activityCount {
+        margin-top: 20px;
+        font-weight: bold;
+        color: #28613b;
+    }
+
+    /*Visible keyboard*/
+    input:focus-visible,
+    button:focus-visible,
+    a:focus-visible {
+        outline: 3px solid #e09b26;
+        outline-offset: 3px;
+}
+
+/*Footer*/
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    }
+
+    /*Responsive layout for smaller screens*/
+    @media (max-width: 600px) {
+        body {
+            padding: 10px;
+        }
+
+    main {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
