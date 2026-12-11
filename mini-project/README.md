@@ -97,13 +97,35 @@ During local testing topic and duration were missing. The issue was in the 'rend
 5. Write the actual live URL here and in the root README. Record which source-code commit the tested deployment used. Commit/push the test notes and check the latest Pages status/site. Documentation may add a later commit; identify the source tested and retest if code changes.
 
 - Root public repository URL: https://github.com/viasmichel/level1-oct2026-week6
-- Actual live mini-project URL: TODO
-- Verified Pages branch/folder: TODO
-- Tested source-code commit hash/URL: TODO
-- Deployed browser/date: TODO
-- Deployed findings and any repair/retest: TODO
-- Final documentation pushed and latest Pages status/site checked: TODO
-- Remaining issue or “no known remaining issue”: TODO
+- Actual live mini-project URL:
+
+[viasmichel.github.io/level1-oct2026-week6](https://viasmichel.github.io/level1-oct2026-week6/)
+
+[viasmichel.github.io/level1-oct2026-week6/mini-project/index.html](https://viasmichel.github.io/level1-oct2026-week6/mini-project/index.html)
+
+- Verified Pages branch/folder:
+
+'main'/'root'-PASS
+
+- Tested source-code commit hash/URL:
+
+be5d483 - Complete Week 6 Assignment 2 workshop finder
+
+- Deployed browser/date:
+
+Google Chrome, December 11, 2026
+
+- Deployed findings and any repair/retest:
+
+No deployment failure was observed
+
+- Final documentation pushed and latest Pages status/site checked:
+
+To be completed
+
+- Remaining issue or “no known remaining issue”:
+
+No known functional issue observed during the live workshop finder tests completed
 
 ## 6. Readiness and Moodle submission
 
