@@ -86,7 +86,7 @@ When a visitor enters 'soil' and submit the form, the event handler reads 'searc
 
 - Local finding/repair or honest no-issue finding:
 
-During local testing topic and duration were missing. The issue was in the 'renderWorkshops() were I mistaskenly assigned duration to the title element. I just corrected the script 
+During local testing topic and duration were missing. The issue was in the 'renderWorkshops() were I mistaskenly assigned duration to the title element. I just corrected the script
 
 ## 5. Publish your app
 
@@ -121,7 +121,7 @@ No deployment failure was observed
 
 - Final documentation pushed and latest Pages status/site checked:
 
-To be completed
+Documentation commited in '5bc92b2' and pushed successfully to 'origin/main'. The published website was checked after deployment and workshop finder was fully accessible
 
 - Remaining issue or “no known remaining issue”:
 

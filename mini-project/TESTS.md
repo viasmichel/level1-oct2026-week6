@@ -35,23 +35,23 @@ I corrected the assignmens to topic.textContent and duration.testContent
 
 Deployed Pages checks — separate observations
 
-**Actual live URL:** 
+**Actual live URL:**
 
 [viasmichel.github.io/level1-oct2026-week6](https://viasmichel.github.io/level1-oct2026-week6/)
 
 [viasmichel.github.io/level1-oct2026-week6/mini-project/index.html](https://viasmichel.github.io/level1-oct2026-week6/mini-project/index.html)
 
-**Browser/version and date:** 
+**Browser/version and date:**
 
 Google Chrome, December 11, 2026
 
-**Source-code commit deployed and tested (hash or URL):** 
+**Source-code commit deployed and tested (hash or URL):**
 
 be5d483 - Complete Week 6 Assignment 2 workshop finder.
 
 **Pages source verified:** TODO: `main`, `/ (root)`
 
-**Root landing → mini-project link works:** 
+**Root landing → mini-project link works:**
 
 PASS- When I clicked  from the published root lanfing page, the workshop finder opened successfully
 
@@ -83,7 +83,7 @@ No deployment failure was observed
 
 - Final documentation pushed and latest Pages status/site checked:
 
-To be completed
+Documentation commited in '5bc92b2' and pushed successfully to 'origin/main'. The published website was checked after deployment and workshop finder was fully accessible
 
 - Known remaining issue, or “no known remaining issue”:
 
