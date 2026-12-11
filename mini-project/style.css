@@ -1,0 +1,161 @@
+/* TODO: give your own workshop finder a readable responsive layout. */
+/* TODO: visibly style keyboard focus; keep labels and status readable. */
+/* Check 320 px and 1280 px; do not hide overflow to conceal layout problems. */
+
+/*1.Basic page setting*/
+
+*{
+box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #26352b;
+    background-color: #f3f7f2;
+
+}
+
+/*2.Page header*/
+
+header {
+    text-align: center;
+    padding: 24px 16px;
+    background-color: #245c3a;
+    color: white;
+    border-radius: 10px;
+    }
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/*.Main content*/
+
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 24px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/*4.Search form*/
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0 30px;
+}
+
+label {
+    flex-basis: 100%;
+    font-weight: bold;
+}
+
+input {
+    flex: 1 1 220px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #9aa99d;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    background-color: #287344;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d5632;
+}
+
+/*5.Visible keyboard focus*/
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #e69b34;
+    outline-offset: 3px;
+}
+
+/*6.Workshop results*/
+
+#workshopList {
+    padding-left: 20px;
+}
+
+#workshopList li {
+    margin-bottom: 16px;
+    padding: 16px;
+    background-color: #edf5ed;
+    border-left: 5px solid #287344;
+    border-radius: 6px;
+}
+
+#workshopList h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #245c3a;
+}
+
+#workshopList p {
+    margin: 4px;
+}
+
+/*7.Search status message*/
+
+#workshopStatus {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/*8.Footer*/
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #245c3a;
+    font-weight: bold;
+}
+
+/*9.Small-screen layout*/
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+    header {
+        padding: 20px 12px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    main {
+        margin: 18px auto;
+        padding: 16px;
+
+    }
+    form {
+        flex-direction: column;
+    }
+    input,
+    button{
+        width: 100%;
+    }
+}
+

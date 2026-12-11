@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Sustainable Agriculture Workshop Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  
+  <header><h1>Sustainable Agriculture Workshop Finder</h1></header>
+  <main>
+   
+    <!--Purpose and reset behavior-->
+    <p>
+      Search for agricultural workshops by title.
+      Leave the search field empty to display all workshops again.
+    </p>
+    <!--: Labeled search form, result container, polite status, and useful instructions. -->
+  <!--Creating a form that will contain the search input and button-->
+
+  <form id="searchForm">
+    <label for="searchInput"> Search workshops by title</label>
+    <input
+    type="text"
+    id="searchInput"
+    name="search"
+    placeholder="Enter a workshop title">
+  
+    <button type="submit">Search</button>  
+  
+  </form>
+  <!--Creating a section for the workshops results-->
+  <section aria-labelledby="resultsHeading">
+    <h2 id="resultsHeading">Available Workshops</h2>
+    <ul id="workshopList"></ul>
+    <p id="workshopStatus" role="status" aria-live="polite">
+      Workshops will appear here.
+    </p>
+  </section>
+</main>
+  
+<footer><p><a href="../index.html">Back to Week 6</a></p></footer>
+</body>
+</html>
